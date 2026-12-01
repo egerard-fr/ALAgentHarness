@@ -11,10 +11,12 @@ application-area: [all]
 
 ## Description
 
-For new or changed translatable `Caption`, `ToolTip`, and `Label` text, write the source in
+Except for object type `page` with `PageType = API`, for new or changed translatable `Caption`, `ToolTip`, and `Label` text, write the source in
 English and include its French translation in `Comment` as `fr-FR=<translation>`. Keep each
 source placeholder in the translation and explain placeholders in the developer comment.
 Do not add translations to deliberately locked, non-translatable text.
+
+For object type `page` with `PageType = API`, Caption does not need translation. use property `locked = true`to reduce translatio`s work.
 
 Check each applicable declaration: the French entry is nonempty, its placeholders match the
 source, and any other comment text is separated from it by `|`. `fr-FR=` must begin an

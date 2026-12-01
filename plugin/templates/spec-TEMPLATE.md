@@ -1,10 +1,11 @@
 ---
 title: <Feature name>
 status: draft          # draft | approved | implemented
+create date : <JJ/MM/AAAA>  # Creation date - french date format
+modify date : <JJ/MM/AAAA>  # Last modification date - french date format
 depends-on: []         # other specs (file names) that must be implemented first
 source: <docs/TASK.md, an issue link, or "conversation">
 ---
-
 # <Feature name>
 
 ## Context
@@ -30,15 +31,15 @@ every test covers exactly one criterion. A criterion you can not test is not fin
 Every new or extended object, by type and name. The ID is always `<AL extension tool>`: it is reserved
 at implementation time, never here.
 
-| Type | ID | Name | Purpose |
-|------|----|------|---------|
-| tableextension | `<AL extension tool>` | "DIR <Name>" | extends Table <ID> "<Base table>" |
+| Type           | ID                      | Name        | Purpose                          |
+| -------------- | ----------------------- | ----------- | -------------------------------- |
+| tableextension | `<AL extension tool>` | "DIR<Name>" | extends Table<ID> "<Base table>" |
 
 New fields:
 
-| Table | ID | Field | Type | Notes |
-|-------|----|-------|------|-------|
-| Table <ID> "<Base table>" | `<AL extension tool>` | "DIR <Field>" | Code[20] | TableRelation, captions |
+| Table                    | ID                      | Field        | Type     | Notes                   |
+| ------------------------ | ----------------------- | ------------ | -------- | ----------------------- |
+| Table<ID> "<Base table>" | `<AL extension tool>` | "DIR<Field>" | Code[20] | TableRelation, captions |
 
 ## Events and extension points
 
@@ -51,18 +52,18 @@ symbols of the BC version in `app/app.json`.
 
 Every Error, Message and Confirm, as the Label it will become.
 
-| Label | Text | Comment (placeholders) |
-|-------|------|------------------------|
-| <Context>Err | '<text with %1>' | %1 = <meaning> |
+| Label        | Text             | Comment (placeholders) |
+| ------------ | ---------------- | ---------------------- |
+| <Context>Err | '<text with %1>' | %1 =<meaning>          |
 
 ## Tests
 
 One row per acceptance criterion, in the same order. `/done` checks that every test named
 here exists.
 
-| Test | Covers | Given / When / Then |
-|------|--------|---------------------|
-| <TestName> | AC1 | ... |
+| Test       | Covers | Given / When / Then |
+| ---------- | ------ | ------------------- |
+| <TestName> | AC1    | ...                 |
 
 ## Reserved IDs
 
@@ -70,7 +71,7 @@ Filled by the implementing agent from its `AL extension tool` reservations. `/do
 against this table.
 
 | Type | ID | Name | App |
-|------|----|------|-----|
+| ---- | -- | ---- | --- |
 
 ## Open questions
 

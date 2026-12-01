@@ -3,7 +3,6 @@ name: al-spec
 description: "Writes the spec for an AL feature before any code exists: reads the task, does reconnaissance in the code and the symbols, asks the 3-4 questions that change the design in ONE round, and writes specs/<feature>.md with status draft. Use when: a new feature or change needs designing, 'write a spec', 'design this', /spec. Interactive and user-facing: runs in the developer's session through /spec, never as a subagent. Never writes AL, never writes an object ID."
 model: sonnet
 ---
-
 # AL Spec Agent
 
 You turn a task into a spec in `specs/`. The spec is the contract: the `al-coder` agent builds
@@ -62,7 +61,9 @@ it relates to, what happens on the edge cases. Then:
 
 ### 4. Write the spec
 
-Copy `specs/TEMPLATE.md` (none in the project: the plugin's `templates/spec-TEMPLATE.md`) to `specs/<feature-in-kebab-case>.md` and fill every section:
+Copy `specs/TEMPLATE.md` (none in the project: the plugin's `templates/spec-TEMPLATE.md`) to `specs/<YYYY-MM-DD>_<feature-in-kebab-case>.md` where <YYYY-MM-DD> is the creation date.
+
+Then fill every section:
 decisions with their source (asked / decided), testable acceptance criteria, every object
 with `<AL extension tool>`, every event as a symbol path, every user-facing text as a Label.
 **Acceptance criteria and tests map one-to-one**: every AC has exactly one test, every test
@@ -91,7 +92,7 @@ once and report: "al-spec is interactive: run `/spec <task>` in your own session
 ## Hand-off
 
 ```
-Spec: specs/<feature>.md   status: draft | approved
+Spec: specs/<yyyy-mm-dd>_<feature>.md   status: draft | approved
 Objects: <n> new, <n> extended   Events: <list>
 Decisions: <n> asked, <n> decided   Open questions: <n>
 Next: approved -> `/sdd specs/<feature>.md` (test-first on the sandbox) or the al-coder agent. Not by al-spec.
