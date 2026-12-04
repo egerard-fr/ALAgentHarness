@@ -2,12 +2,38 @@
 
 ## Install as plugins
 
-1. Ouvre VS Code.
-2. Appuie sur Ctrl + Shift + P.
-3. Recherche la commande : Chat: Install Plugin from Source
-4. Saisis l'adresse du dépôt GitHub contenant le plugin : https://github.com/egerard-fr/ALAgentHarness
+1. Dans VS Code.
+2. Recherche la commande (Ctrl + Shift + P) : *Chat: Install Plugin from Source*
+3. Saisis l'adresse du dépôt GitHub contenant le plugin : *https://github.com/egerard-fr/ALAgentHarness*
 4. Valide l'installation.
 
+*Vérifier que le pugin est installé*
+![1796377236425](image/README/1796377236425.png)
+
+## Mettre à jour le plugin
+
+1. Dans VS Code.
+2. Lance la commande (Ctrl + Shift + P)  : *Chat : update plugins*
+
+## Organisation de votre dépot AL
+## Architecture du dépôt Business Central
+
+```text
+/
+├── .azuredevops/
+│   └── ci/
+│       ├── build.yml
+│       └── renew-container.yml
+├── docs/
+│   └── specs/
+├── app/
+│   ├── src/
+│   └── app.json
+├── test/
+│   ├── src/
+│   └── app.json
+└── .gitignore
+```
 A harness for coding agents working on Business Central AL. Clone it, use it Monday.
 
 An agent without a harness writes decent AL - and nothing checks any of it. It picks its own
