@@ -1,5 +1,13 @@
 # AL Agent Harness
 
+## Install as plugins
+
+1. Ouvre VS Code.
+2. Appuie sur Ctrl + Shift + P.
+3. Recherche la commande : Chat: Install Plugin from Source
+4. Saisis l'adresse du dépôt GitHub contenant le plugin : https://github.com/egerard-fr/ALAgentHarness
+4. Valide l'installation.
+
 A harness for coding agents working on Business Central AL. Clone it, use it Monday.
 
 An agent without a harness writes decent AL - and nothing checks any of it. It picks its own

@@ -1,0 +1,10 @@
+{
+  "name": "al-agent-harness",
+  "version": "1.0.0",
+  "description": "Agents et skills GitHub Copilot pour le développement AL dans Microsoft Dynamics 365 Business Central",
+  "author": {
+    "name": "Edouard Gerard"
+  },
+  "repository": "https://github.com/egerard-fr/ALAgentHarness",
+  "license": "MIT"
+}
