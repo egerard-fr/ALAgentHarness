@@ -14,6 +14,5 @@
     "agents",
     "harness",
     "skills"
-  ],
-  "dependencies": []  
+  ]
 }
