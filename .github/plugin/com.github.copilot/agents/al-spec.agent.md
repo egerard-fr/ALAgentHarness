@@ -1,7 +1,6 @@
 ---
 name: al-spec
 description: "Writes the spec for an AL feature before any code exists: reads the task, does reconnaissance in the code and the symbols, asks the 3-4 questions that change the design in ONE round, and writes specs/<feature>.md with status draft. Use when: a new feature or change needs designing, 'write a spec', 'design this', /spec. Interactive and user-facing: runs in the developer's session through /spec, never as a subagent. Never writes AL, never writes an object ID."
-model: sonnet
 ---
 # AL Spec Agent
 
