@@ -1,5 +1,5 @@
 ---
-title: <Feature name>
+ititle: <Feature name>
 status: draft          # draft | approved | implemented
 create date : <JJ/MM/AAAA>  # Creation date - french date format
 modify date : <JJ/MM/AAAA>  # Last modification date - french date format

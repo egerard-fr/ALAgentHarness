@@ -30,7 +30,7 @@ as a subagent.
 
 - A file (`docs/TASK.md`) or text: read it.
 - The task references an issue: read the issue. Otherwise proceed; no issue is fine.
-- Check `specs/` for a spec on the same feature. Exists: update it instead of writing a
+- Check `docs/specs/` for a spec on the same feature. Exists: update it instead of writing a
   second one. Note specs this feature depends on in `depends-on:`.
 
 ### 2. Reconnaissance
@@ -92,7 +92,7 @@ once and report: "al-spec is interactive: run `/spec <task>` in your own session
 ## Hand-off
 
 ```
-Spec: specs/<yyyy-mm-dd>_<feature>.md   status: draft | approved
+Spec: docs/specs/<yyyy-mm-dd>_<feature>.md   status: draft | approved
 Objects: <n> new, <n> extended   Events: <list>
 Decisions: <n> asked, <n> decided   Open questions: <n>
 Next: approved -> `/sdd specs/<feature>.md` (test-first on the sandbox) or the al-coder agent. Not by al-spec.

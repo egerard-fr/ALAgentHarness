@@ -184,7 +184,7 @@ subscriptions, so you can switch.
 `specs/` folder with `specs/README.md` (lifecycle + an index of every spec) and
 `specs/TEMPLATE.md` with frontmatter (`status: draft | approved | implemented`,
 `depends-on:`), sections: context, acceptance criteria, objects by type + name with
-`<Ninja>` as ID, tests, open questions. **Every acceptance criterion maps to exactly one
+`<to assign>` as ID, tests, open questions. **Every acceptance criterion maps to exactly one
 test, and every test to exactly one acceptance criterion.**
 `.claude/agents/al-spec.md`, started with `/spec`: the spec writer is interactive and
 user-facing, so it runs **in your session, not as a subagent**. It reads the task, does
