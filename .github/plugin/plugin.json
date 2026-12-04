@@ -1,7 +1,6 @@
 {
   "name": "al-agent-harness",
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Agents et skills GitHub Copilot pour le développement AL dans Microsoft Dynamics 365 Business Central",
   "author": {
     "name": "waldo & AJ, Edouard Gerard"
