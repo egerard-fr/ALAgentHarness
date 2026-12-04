@@ -4,7 +4,7 @@ codeunit 50104 "DIR Carrier Notifications"
     var
         CarrierAssignedMsg: Label 'Carrier %1 is now the preferred carrier of customer %2.', Comment = '%1 = Carrier Code, %2 = Customer No.';
     begin
-        Message(CarrierAssignedMsg, Customer."Preferred Carrier PTE", Customer."No.");
+        Message(CarrierAssignedMsg, Customer."DIR Preferred Carrier", Customer."No.");
     end;
 
     procedure ConfirmReleaseWithoutCarrier(SalesHeader: Record "Sales Header"): Boolean

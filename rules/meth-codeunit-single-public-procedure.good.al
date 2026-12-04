@@ -2,7 +2,7 @@
 // The tableextension exposes the entry point...
 tableextension 50101 "DIR Customer" extends Customer
 {
-    procedure CheckPreferredCarrierPTE()
+    procedure DIRCheckPreferredCarrier()
     var
         DIRCustomerCheckCarrierMeth: Codeunit "DIR Customer CheckCarrier Meth";
     begin
@@ -28,7 +28,7 @@ codeunit 50102 "DIR Customer CheckCarrier Meth"
     begin
         if IsHandled then
             exit;
-        if Customer."Preferred Carrier PTE" = '' then
+        if Customer."DIR Preferred Carrier" = '' then
             Error(NoPreferredCarrierErr, Customer."No.");
     end;
 

@@ -4,7 +4,7 @@ codeunit 50104 "DIR Carrier Notifications"
     var
         Text001: Label 'Carrier %1 is now the preferred carrier of customer %2.'; // meaningless name, no Comment
     begin
-        Message(Text001, Customer."Preferred Carrier PTE", Customer."No.");
+        Message(Text001, Customer."DIR Preferred Carrier", Customer."No.");
     end;
 
     procedure ErrorNoPreferredCarrier(Customer: Record Customer)

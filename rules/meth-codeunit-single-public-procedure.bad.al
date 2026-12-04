@@ -10,7 +10,7 @@ codeunit 50102 "DIR Customer CheckCarrier Meth"
 
     procedure HasPreferredCarrier(Customer: Record Customer): Boolean // must be local
     begin
-        exit(Customer."Preferred Carrier PTE" <> '');
+        exit(Customer."DIR Preferred Carrier" <> '');
     end;
 
     var

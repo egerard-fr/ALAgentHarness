@@ -23,7 +23,7 @@ pageextension 50101 "DIR Customer Card" extends "Customer Card"
     var
         NoPreferredCarrierErr: Label 'Customer %1 has no preferred carrier.', Comment = '%1 = Customer No.';
     begin
-        if Rec."Preferred Carrier PTE" = '' then
+        if Rec."DIR Preferred Carrier" = '' then
             Error(NoPreferredCarrierErr, Rec."No.");
     end;
 }

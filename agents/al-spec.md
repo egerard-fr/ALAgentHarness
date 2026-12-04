@@ -42,7 +42,13 @@ as a subagent.
 - Use the `al-knowledge` skill for any pattern you are not certain of.
 - Follow the `company-rules` skill: every applicable plugin or project rule becomes a design
   constraint under `## Decisions` (object and field names follow them).
-- Read the affix from `app/AppSourceCop.json`.
+- Read the affix from `app/AppSourceCop.json` and check the applicable VS Code
+  `settings.json` (normally `.vscode/settings.json`) for `CRS.ObjectNamePrefix` and
+  `CRS.ObjectNameSuffix`. Record the configured naming convention in `## Decisions`.
+  If exactly one CRS setting is configured, follow it for object names. If neither is
+  configured, follow `mandatoryAffixes` and applicable company rules. If both settings are
+  configured or they conflict with applicable rules, ask the developer which convention to
+  use during the question round; do not assume.
 
 ### 3. Ask - one round (gate)
 
@@ -51,6 +57,10 @@ it relates to, what happens on the edge cases. Then:
 
 - Anything you can answer from the task, the code or the symbols is **not a question**:
   decide it, and record it under `## Decisions` with the reason.
+- If it remains unclear whether a name should use a prefix or suffix after checking the task,
+  existing code, applicable rules, `app/AppSourceCop.json`, and the applicable
+  `settings.json` CRS properties, ask the user during this question round. Do not assume a
+  naming convention.
 - Ask the rest with `AskUserQuestion` in **ONE** round, at most 4 questions, 2-4 options
   each. Every option says what it means for the solution: what it includes, what it rules
   out, what it costs. Put your recommendation first and mark it "(Recommended)".

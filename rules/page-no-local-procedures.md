@@ -22,7 +22,7 @@ Check: no line matching `local procedure` in a file that declares a `page` or
 
 ## Best Practice
 
-The action calls `Rec.CheckPreferredCarrierPTE()`. The logic can be tested without opening
+The action calls `Rec.DIRCheckPreferredCarrier()`. The logic can be tested without opening
 the page, reused by an API page or a job queue, and found in one place.
 
 See sample: [`page-no-local-procedures.good.al`](page-no-local-procedures.good.al).

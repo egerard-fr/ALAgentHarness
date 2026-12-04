@@ -2,7 +2,7 @@ tableextension 50101 "DIR Customer" extends Customer
 {
     fields
     {
-        field(50100; "DIR Preferred Carrier PTE"; Code[20])
+        field(50100; "DIR Preferred Carrier"; Code[20])
         {
             Caption = 'Preferred Carrier';
             DataClassification = CustomerContent;
@@ -10,7 +10,7 @@ tableextension 50101 "DIR Customer" extends Customer
         }
     }
 
-    procedure CheckPreferredCarrierPTE()
+    procedure DIRCheckPreferredCarrier()
     var
         DIRCustomerCheckCarrierMeth: Codeunit "DIR Customer CheckCarrier Meth";
     begin

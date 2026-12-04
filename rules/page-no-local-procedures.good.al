@@ -13,7 +13,7 @@ pageextension 50101 "DIR Customer Card" extends "Customer Card"
 
                 trigger OnAction()
                 begin
-                    Rec.CheckPreferredCarrierPTE();
+                    Rec.DIRCheckPreferredCarrier();
                 end;
             }
         }
