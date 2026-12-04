@@ -1,23 +1,18 @@
 # rules/
 
-The plugin supplies shared translation rules to every project. The rules in this folder are
-local to this project: they add to the shared rules or override a shared rule with the same
-article filename and both local examples. To change shared rules for all projects, edit the
-plugin's `rules/` instead; local copies are not synchronized automatically.
+These are shared rules shipped with the plugin and applied in every project. The project
+may add a rule in its own `rules/`, or override a shared rule by supplying an article with
+the same filename and both local examples. The `company-rules` skill applies the merged set.
 
 | Rule | In one line |
 |------|-------------|
-| `meth-codeunit-single-public-procedure` | table business logic lives in a Meth codeunit with exactly one public procedure |
-| `tableextension-pte-suffix` | new fields and procedures in a tableextension end in ` PTE` |
-| `page-no-local-procedures` | pages and page extensions have no local procedures |
-| `label-naming` | Labels are named `<Context><Reason>Err`, `...Msg`, `...Qst` |
-| `single-object-per-file` | one AL object per `.al` file |
 | `translation-in-comment` | provide French translations in comments for XLIFF Sync |
+| `tooltip-on-table` | provide rule to set Tooltip on table's field instead page's field|
 | `use-table-field-captions` | reuse table and field captions in user-facing messages |
 
 ## How the harness uses this folder
 
-- The `company-rules` skill lists both plugin and project rule folders every time.
+- The `company-rules` skill lists both shared and project folders every time; it never works from a fixed list.
 - Agents that write AL (`al-coder`, `al-sdd`) apply every applicable rule while writing.
 - `/done` line D7 and the `al-reviewer` agent report PASS / FAIL per rule.
 - A rule here wins over general guidance (BCQuality, Microsoft Learn) when they disagree.
