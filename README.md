@@ -1,5 +1,9 @@
 # AL Agent Harness
 
+## Note de relase
+
+04/12/2026 : suppression dépendances bc-observatory@bc-observatory dans plugin.json
+
 ## Installer plugin annexe
 
 ### BCQuality (bcobservability -optionnel-)

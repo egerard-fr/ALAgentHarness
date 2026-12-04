@@ -15,7 +15,5 @@
     "harness",
     "skills"
   ],
-  "dependencies": [
-    "bc-observatory@bc-observatory"
-  ]  
+  "dependencies": []  
 }
